@@ -6,6 +6,7 @@ const FILES = [
   "./index.html",
   "./manifest.json",
   "./icon.PNG",
+  "./icon.2..PNG",
   "./background.PNG"
 ];
 
