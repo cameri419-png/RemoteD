@@ -42,3 +42,9 @@ document.getElementById('sendText').addEventListener('click',()=>{const v=docume
 document.getElementById('fullscreenBtn').addEventListener('click',async()=>{const el=document.getElementById('pcScreen');try{if(!document.fullscreenElement&&el.requestFullscreen)await el.requestFullscreen();else if(document.exitFullscreen)await document.exitFullscreen()}catch(e){toast('Trình duyệt chưa hỗ trợ phóng to vùng màn hình')} });
 if('serviceWorker'in navigator&&location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 </script></body></html>
+body {
+    background-image: url("./background.PNG");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
