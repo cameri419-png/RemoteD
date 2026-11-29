@@ -1,5 +1,4 @@
-
-const CACHE_NAME = "remoted-shell-v4";
+const CACHE_NAME = "remoted-shell-v5";
 
 const FILES = [
   "./",
