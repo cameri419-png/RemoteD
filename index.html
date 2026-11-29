@@ -36,36 +36,42 @@ button,input{font:inherit}button{border:0;cursor:pointer}.app{max-width:560px;ma
 <p class="note">Lưu ý: Quick Launch 0.4 hiện lưu danh sách ứng dụng trên iPhone. Việc mở ứng dụng thực tế trên Windows cần RemoteD Agent, sẽ được bổ sung ở phiên bản kết nối tiếp theo.</p>
 <p class="note">Lưu ý: phiên bản 0.4 mới cập nhật giao diện. Điều khiển chuột và truyền màn hình thật sẽ hoạt động sau khi cài RemoteD Agent trên Windows.</p>
 </section>
-<section class="page" id="devices"><h2>Thiết bị</h2><p class="sub">Quản lý máy tính sẽ kết nối với RemoteD.</p><div class="card"><div class="row"><div><b>My Windows PC</b><div class="muted">Windows 11 · Máy tính cá nhân</div></div><span class="status">Offline</span></div><p class="note" style="margin-top:14px">Chưa có máy tính nào được kết nối. Phần thêm và ghép nối thiết bị sẽ được hoàn thiện ở bước tiếp theo.</p></div></section>
+<section class="page" id="devices">
+  <h2>Thiết bị</h2>
+  <p class="sub">Quản lý máy tính sẽ kết nối với RemoteD.</p>
+<div class="card">
+    <div class="row">
+      <div>
+        <b>My Windows PC</b>
+        <div class="muted">Windows 11 · Máy tính cá nhân</div>
+      </div>
+      <span class="status">Offline</span>
+    </div>
+    <p class="note" style="margin-top:14px">
+      Chưa có máy tính nào được kết nối. Phần thêm và ghép nối thiết bị sẽ được hoàn thiện ở bước tiếp theo.
+    </p>
+  </div>
 <div class="card" id="powerControls">
-<b>Điều khiển nguồn điện</b>
-<p class="note">Quản lý trạng thái nguồn điện của máy tính Windows.</p>
+    <b>Điều khiển nguồn điện</b>
+    <p class="note">Quản lý trạng thái nguồn điện của máy tính Windows.</p>
 <div class="power-list">
-<button class="power-action" data-power="sleep" type="button">
-<span class="symbol">☾</span>
-<span>
-<strong>Chế độ ngủ</strong>
-<small>Đưa máy tính vào trạng thái ngủ</small>
-</span>
-</button>
+      <button class="power-action" data-power="sleep" type="button">
+        <span class="symbol">☾</span>
+        <span><strong>Chế độ ngủ</strong><small>Đưa máy tính vào trạng thái ngủ</small></span>
+      </button>
 <button class="power-action" data-power="restart" type="button">
-<span class="symbol">↻</span>
-<span>
-<strong>Khởi động lại</strong>
-<small>Khởi động lại Windows</small>
-</span>
-</button>
-<button class="power-action" data-power="shutdown" type="button">
-<span class="symbol">⏻</span>
-<span>
-<strong>Tắt máy</strong>
-<small>Tắt máy tính Windows</small>
-</span>
-</button>
-</div>
+        <span class="symbol">↻</span>
+        <span><strong>Khởi động lại</strong><small>Khởi động lại Windows</small></span>
+      </button>
+
+      <button class="power-action" data-power="shutdown" type="button">
+        <span class="symbol">⏻</span>
+        <span><strong>Tắt máy</strong><small>Tắt máy tính Windows</small></span>
+      </button>
+    </div>
 </div>
 </section>
-<section class="page" id="settings"><h2>Cài đặt</h2><p class="sub">Tùy chỉnh và thông tin ứng dụng.</p><div class="card"><b>Giao diện</b><div class="setting"><span>Hình nền</span><b>background.PNG</b></div><p class="note">Đặt ảnh của bạn cùng thư mục với index.html và đặt tên chính xác là background.PNG. Hướng dẫn chi tiết ở phần triển khai.</p></div><div class="card"><b>Thông tin ứng dụng</b><div class="setting"><span>Tên ứng dụng</span><b>RemoteD</b></div><div class="setting"><span>Phiên bản</span><b>0.3</b></div><div class="setting"><span>Trạng thái</span><span class="status demo">Prototype</span></div></div><p class="note">RemoteD Prototype 0.3 · Quick Launch danh sách cục bộ, chưa mở ứng dụng Windows thật.</p></section>
+<section class="page" id="settings"><h2>Cài đặt</h2><p class="sub">Tùy chỉnh và thông tin ứng dụng.</p><div class="card"><b>Giao diện</b><div class="setting"><span>Hình nền</span><b>background.PNG</b></div><p class="note">Đặt ảnh của bạn cùng thư mục với index.html và đặt tên chính xác là background.PNG. Hướng dẫn chi tiết ở phần triển khai.</p></div><div class="card"><b>Thông tin ứng dụng</b><div class="setting"><span>Tên ứng dụng</span><b>RemoteD</b></div><div class="setting"><span>Phiên bản</span><b>0.4</b></div><div class="setting"><span>Trạng thái</span><span class="status demo">Prototype</span></div></div><p class="note">RemoteD Prototype 0.4 · Quick Launch danh sách cục bộ, chưa mở ứng dụng Windows thật.</p></section>
 </main></div>
 <nav class="nav"><button class="active" data-tab="control"><span>⌖</span>Control</button><button data-tab="devices"><span>▣</span>Devices</button><button data-tab="settings"><span>⚙</span>Settings</button></nav><div class="toast" id="toast" role="status"></div><div class="confirm-layer"id="confirmLayer"role="dialog"aria-modal="true"aria-labelledby="confirmTitle"><div class="confirm-box"><h3 id="confirmTitle">Xác nhận thao tác</h3><p id="confirmText"></p><div class="two"><button class="btn secondary" id="cancelPower">Hủy</button><button class="btn" id="confirmPower">Xác nhận</button>
 </div>
